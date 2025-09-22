@@ -1,0 +1,9 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+
+:root {
+  --blue: #1061a7;
+  --light-blue: #96b2f3;
+}
